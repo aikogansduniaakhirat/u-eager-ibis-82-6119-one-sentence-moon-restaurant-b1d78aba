@@ -1,0 +1,10 @@
+{
+  "name": "u-eager-ibis-82-6119-one-sentence-moon-restaurant-b1d78aba",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts",
+    "test": "node test-entry.ts"
+  }
+}
